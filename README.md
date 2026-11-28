@@ -11,3 +11,4 @@
 - [Creating 3D droneshows for the real world - YouTube](https://www.youtube.com/watch?v=F2ccAyOsZkA)
 - [The New Drone Show Creator - YouTube](https://www.youtube.com/watch?v=V2-vaj0Yxlg)
 - https://www.cnblogs.com/qz85784989/p/21070216
+- [Post | LinkedIn](https://www.linkedin.com/posts/arjunvallyath_robotics-inversekinematics-kinematics-share-7531919875381002240-6b-a/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACiaVa8B_MLLk9748oOqSKl-2Ov6zjTeVZM)
